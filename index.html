@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+    <title>Nine Icon Suite</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"> </script>
+    <style>
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding:20px;
+            }
+    </style>
+    </head>
+
+    <body>
+        <script>
+            var sound1 = new buzz.sound("sound/mugtap.wav")
+            var sound2 = new buzz.sound("sound/patPat.mp3")
+            var sound3 = new buzz.sound("sound/PlasmaBeam.mp3")
+
+            window.onload = function(){
+                document.getElementById('cirBlu').addEventListener('click', function () {sound1.play();})
+                document.getElementById('triOrange').addEventListener('click', function (){sound2.play();})
+                document.getElementById('squWhite') .addEventListener('click', function (){sound3.play();})
+            };
+        </script>
+        <div class="row">
+            <div class="image-container"><img id="Bicycle" src="img/Bicycle_i1.png" onmouseover="this.src='img/Bicycle_i2.png';" onmouseout="this.src='img/Bicycle_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Dumbell" src="img/Dumbell_i1.png" onmouseover="this.src='img/Dumbell_i2.png';" onmouseout="this.src='img/Dumbell_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Paperplane" src="img/Paperplane_i1.png" onmouseover="this.src='img/Paperplane_i2.png';" onmouseout="this.src='img/Paperplane_i1.png';" height="200" width="200"/></div>
+    
+        </div>
+
+       
+        <div class="row">
+            <div class="image-container"><img id="Solarsystem" src="img/Solarsystem_i1.png" onmouseover="this.src='img/Solarsystem_i2.png';" onmouseout="this.src='img/Solarsystem_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Sputnik" src="img/Sputnik_i1.png" onmouseover="this.src='img/Sputnik_i2.png';" onmouseout="this.src='img/Sputnik_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Stopwatch" src="img/Stopwatch_i1.png" onmouseover="this.src='img/Stopwatch_i2.png';" onmouseout="this.src='img/Stopwatch_i1.png';" height="200" width="200"/></div>
+    
+        </div>
+
+
+        <div class="row">
+            <div class="image-container"><img id="Surfboards" src="img/Surfboards_i1.png" onmouseover="this.src='img/Surfboards_i2.png';" onmouseout="this.src='img/Surfboards_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Trafficlight" src="img/Trafficlight_i1.png" onmouseover="this.src='img/Trafficlight_i2.png';" onmouseout="this.src='img/Trafficlight_i1.png';" height="200" width="200"/></div>
+            <div class="image-container"><img id="Train" src="img/Train_i1.png" onmouseover="this.src='img/Train_i2.png';" onmouseout="this.src='img/Train_i1.png';" height="200" width="200"/></div>
+    
+        </div>
+    </body>
+    
+</html>
+
+
